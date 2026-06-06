@@ -1,0 +1,469 @@
+/* public-sans-100 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 100;
+    src: url('../fonts/public-sans-v21-latin-100.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-200 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 200;
+    src: url('../fonts/public-sans-v21-latin-200.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/public-sans-v21-latin-300.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/public-sans-v21-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-500 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/public-sans-v21-latin-500.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-600 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/public-sans-v21-latin-600.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/public-sans-v21-latin-700.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-800 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 800;
+    src: url('../fonts/public-sans-v21-latin-800.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* public-sans-900 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 900;
+    src: url('../fonts/public-sans-v21-latin-900.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1150px;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* header  */
+
+.header {}
+
+.header-inner {
+    padding: 18px 0;
+}
+
+.header-list,
+nav {
+    display: inline-block;
+}
+
+nav {
+    margin-left: 200px;
+    margin-right: 226px;
+}
+
+.header-list li {
+    display: inline-block;
+}
+
+.header-item+.header-item {
+    margin-left: 30px;
+}
+
+.header-item-link {
+
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -0.11px;
+    color: #9597A5;
+    ;
+}
+
+.header-btn {
+    background: linear-gradient(135deg, #33D35E 0%, #2AB6D9 99.58%);
+    border-radius: 22px;
+    font-family: Public Sans;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #ffff;
+    padding: 8px 36px;
+    border: none;
+}
+
+/* hero  */
+.hero {
+    background-color: #fafafa;
+}
+
+.hero-inner {
+    padding: 170px 0;
+}
+
+.hero-box {
+    max-width: 447px;
+}
+
+.hero-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 56px;
+    line-height: 64px;
+    letter-spacing: -1px;
+    color: #2d314d;
+    margin-bottom: 24px;
+}
+
+.here-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -0.28px;
+    margin-bottom: 36px;
+    color: #9597A5;
+}
+
+.hero-btn {
+    
+}
+
+/* service */
+.service {
+    background: #F4F5F7;
+}
+
+.sevice-inner {
+    padding: 96px 0;
+}
+
+.servise-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 40px;
+    line-height: 64px;
+    letter-spacing: -0.71px;
+    margin-bottom: 16px;
+    color: #2D314D;
+}
+
+.service-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -0.28px;
+    margin-bottom: 72px;
+    color: #9597A5;
+}
+
+.service-box {}
+
+.service-card {
+    max-width: 255px;
+}
+
+.service-img {
+    margin-bottom: 40px;
+}
+
+.service-card-title {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: -0.25px;
+    margin-bottom: 26px;
+    color: #2D314D;
+}
+
+.service-card-text {
+    color: #9597A5;
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: -0.25px;
+}
+
+/* service  */
+.service {
+    background: #F4F5F7;
+}
+
+.service-inner {
+    padding: 96px 0;
+}
+
+.service-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 40px;
+    line-height: 64px;
+    letter-spacing: -0.71px;
+    margin-bottom: 16px;
+    color: #2D314D;
+}
+
+.service-box {}
+
+.service-card {
+    display: inline-block;
+    min-width: 255px;
+}
+
+.service-img {
+    margin-bottom: 40px;
+}
+.service-card-title {
+    margin-bottom: 8px;
+    color: #9597A5;
+}
+
+.service-card-text {
+    color: #92949d;
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: -0.2px;
+
+}
+
+/* .article  */
+.article-wrapper {
+    background-color: #fafafa;
+}
+
+.article-inner {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.article-title {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 40px;
+    line-height: 64px;
+    letter-spacing: -0.71px;
+    color: #2D314D;
+    margin-bottom: 40px;
+}
+
+.article-box {
+    font-size: 0;
+}
+
+.article {
+    max-width: 251px;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 16px;
+}
+
+.article-service-img {
+    width: 100%;
+    display: block;
+}
+
+.article + .article {
+    margin-left: 30px;
+}
+
+.article-inner-box {
+    padding: 25px;
+}
+
+.article-author {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 18px;
+    letter-spacing: -0.16px;
+    color: #9597A5;
+}
+
+.article-inner-text {
+    font-family: Public Sans;
+    font-weight: 100;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: -0.29px;
+    color: #2D314D;
+    padding: 8px 0;
+}
+
+.article-text {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: -0.2px;
+    color: #9597A5;
+}
+
+/* footer  */
+
+.footer {
+    background-color: #2D314D;
+    padding: 30px 0;
+}
+
+.footer-container {
+    max-width: 1110px;
+    margin: 0;
+    padding-left: 165px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+}
+
+.social-icons {
+    display: flex;
+    margin-left: 15px;
+}
+
+.social-icons img {
+    width: 20px;
+    cursor: pointer;
+}
+
+.footer-links {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    display: flex;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+    flex-direction: column;
+}
+
+.footer-links a {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    color: #FFFFFF;
+}
+
+.invite-btn {
+    background: linear-gradient(to right, #31d35c, #2bb7da);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.footer-right button {
+    font-family: Public Sans;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+
+.footer-right-p {
+    font-family: Public Sans;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    text-align: right;
+    color: #b3b4b8;
+}
